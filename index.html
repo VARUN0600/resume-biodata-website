@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Resume and Bio-data Website — Home Page">
+  <title>Home | Varun Kashyap M R — Resume &amp; Bio-data</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="site-header">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">
+        <span class="brand-mark" aria-hidden="true">VK</span>
+        <span class="brand-text">Varun Kashyap M R</span>
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        id="nav-toggle"
+        aria-label="Toggle navigation menu"
+        aria-expanded="false"
+        aria-controls="primary-nav"
+      >
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+        <span class="hamburger-line"></span>
+      </button>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main Navigation">
+        <ul class="nav-list">
+          <li><a href="index.html" class="nav-link active" aria-current="page">Home</a></li>
+          <li><a href="resume.html" class="nav-link">Resume</a></li>
+          <li><a href="biodata.html" class="nav-link">Bio-data</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Main Content -->
+  <main>
+    <!-- Hero / Introduction Section -->
+    <section class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <span class="badge">Academic &amp; Career Portfolio</span>
+          <h1 class="hero-title">Hello, I'm <span class="text-primary">Varun Kashyap M R</span></h1>
+          <p class="hero-subtitle">Undergraduate Engineering Student &bull; Computer Science and Engineering &bull; Bangalore Institute of Technology</p>
+          <p class="hero-description">
+            Welcome to my personal portfolio website. I am Varun Kashyap M R, an Undergraduate
+            Engineering Student in the Department of Computer Science and Engineering at Bangalore
+            Institute of Technology. Use the navigation above or the quick links below to view
+            my resume or personal bio-data.
+          </p>
+          <div class="hero-actions">
+            <a href="resume.html" class="btn btn-primary">View My Resume</a>
+            <a href="biodata.html" class="btn btn-outline">View Bio-data</a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="profile-card">
+            <img
+              src="images/profile-placeholder.svg"
+              alt="Profile placeholder illustration for Varun Kashyap M R"
+              class="profile-avatar"
+              width="220"
+              height="220"
+            >
+            <div class="profile-card-info">
+              <h2 class="profile-card-name">Varun Kashyap M R</h2>
+              <p class="profile-card-role">Undergraduate Engineering Student (CSE)</p>
+              <p class="profile-card-location">Bengaluru, Karnataka</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Introduction Tabs (jQuery) -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">About Me</h2>
+          <p class="section-subtitle">Select a tab below to explore my academic focus, strengths, and career goals.</p>
+        </div>
+
+        <div class="tabs-wrapper">
+          <div class="tab-buttons" role="tablist" aria-label="Introduction Categories">
+            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="tab-background">
+              Academic Background
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-interests">
+              Technical Interests
+            </button>
+            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="tab-goals">
+              Career Goals
+            </button>
+          </div>
+
+          <div class="tab-panels">
+            <div class="tab-panel active" id="tab-background" role="tabpanel">
+              <h3>Academic Background</h3>
+              <p>
+                I am currently an <strong>Undergraduate Engineering Student</strong> in the
+                Department of <strong>Computer Science and Engineering</strong> at
+                <strong>Bangalore Institute of Technology</strong>, with an expected graduation in
+                <strong>[Graduation Year]</strong>. My coursework emphasizes software engineering,
+                web technologies, databases, and problem-solving fundamentals.
+              </p>
+            </div>
+            <div class="tab-panel" id="tab-interests" role="tabpanel">
+              <h3>Technical Interests</h3>
+              <p>
+                I enjoy building clean, accessible, and responsive web interfaces using
+                <strong>HTML5, CSS3, JavaScript, and jQuery</strong>, alongside exploring
+                <strong>[Backend / Programming Interest, e.g., Python, SQL, or Java]</strong> to
+                create practical full-stack college projects.
+              </p>
+            </div>
+            <div class="tab-panel" id="tab-goals" role="tabpanel">
+              <h3>Career Goals</h3>
+              <p>
+                My goal is to join an innovative engineering team as an intern or entry-level
+                developer where I can apply my academic knowledge, learn modern development
+                workflows, and contribute to reliable, user-friendly software products.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quick Navigation Cards -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2 class="section-title">Explore This Website</h2>
+          <p class="section-subtitle">Quick access to every section of my academic and personal profile.</p>
+        </div>
+
+        <div class="cards-grid cards-grid-3">
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">01</div>
+            <h3 class="card-title">Professional Resume</h3>
+            <p class="card-text">
+              Review my career objective, educational qualifications, technical skill set,
+              academic projects, certifications, and achievements — ready to print.
+            </p>
+            <a href="resume.html" class="card-link">Open Resume &rarr;</a>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">02</div>
+            <h3 class="card-title">Personal Bio-data</h3>
+            <p class="card-text">
+              View structured personal particulars including date of birth, nationality,
+              residential address, known languages, hobbies, and signed declaration.
+            </p>
+            <a href="biodata.html" class="card-link">Open Bio-data &rarr;</a>
+          </article>
+
+          <article class="info-card">
+            <div class="card-icon" aria-hidden="true">03</div>
+            <h3 class="card-title">Quick Contact</h3>
+            <p class="card-text">
+              Email: <strong>varunkashyap382006@gmail.com</strong><br>
+              Phone: <strong>6360264539</strong>
+            </p>
+            <button
+              type="button"
+              class="btn btn-sm btn-outline copy-email-btn"
+              data-email="varunkashyap382006@gmail.com"
+            >
+              Copy Email Address
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Toast Notification -->
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <!-- Back to Top Button -->
+  <button type="button" id="back-to-top" class="back-to-top" aria-label="Back to top" title="Back to top">
+    &uarr;
+  </button>
+
+  <!-- Consistent Footer -->
+  <footer class="site-footer">
+    <div class="container footer-container">
+      <div class="footer-brand">
+        <p class="footer-title">Varun Kashyap M R</p>
+        <p class="footer-note">College Assignment &bull; Multi-Page Resume &amp; Bio-data Website</p>
+      </div>
+      <nav class="footer-nav" aria-label="Footer Navigation">
+        <a href="index.html">Home</a>
+        <a href="resume.html">Resume</a>
+        <a href="biodata.html">Bio-data</a>
+      </nav>
+      <p class="footer-copy">&copy; <span class="current-year">2026</span> Varun Kashyap M R. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+</html>
